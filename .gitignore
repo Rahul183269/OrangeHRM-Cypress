@@ -1,0 +1,9 @@
+
+node_modules/
+cypress/videos/
+cypress/screenshots/
+cypress/downloads/
+coverage/
+.nyc_output/
+.env
+.env.*
