@@ -1,5 +1,7 @@
 # OrangeHRM E2E Test Automation
 
+![Cypress E2E Tests](https://github.com/Rahul183269/OrangeHRM-Cypress/actions/workflows/cypress.yml/badge.svg)
+
 An end-to-end test automation project for the OrangeHRM demo application, built using **Cypress and TypeScript** with the Page Object Model (POM) design pattern.
 
 ## Project Overview
@@ -147,6 +149,15 @@ These generated files are excluded from Git using `.gitignore`.
 ## GitHub Repository
 
 https://github.com/Rahul183269/OrangeHRM-Cypress
+
+
+## CI/CD Integration
+
+GitHub Actions is configured to execute Cypress E2E tests automatically on:
+- Push to main
+- Pull requests targeting main
+
+The workflow runs tests in headless Chrome on Ubuntu.
 
 ## Author
 
